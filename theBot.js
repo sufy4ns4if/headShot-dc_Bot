@@ -19,10 +19,10 @@ for (const file of commandFiles)
     if ('data' in command && 'execute' in command) //exists check for data and execute
     {
         client.commands.set( command.data.name, command )
-        console.log('Loaded command: /${command.data.name}')
+        console.log(`Loaded command: /${command.data.name}`)
     }
     else { //skip commands that are missing properties
-        console.log('[Warning] ${file} is missing "data" or "execute" so it was skipped.' )
+        console.log(`[Warning] ${file} is missing "data" or "execute" so it was skipped.`)
     }
 }
 
@@ -45,7 +45,7 @@ async function deployCommands()
         }
     }
     catch (error) {
-        console.error('Couldnt register commands, The bot will still start')
+        console.error(`Couldnt register commands, The bot will still start`)
         console.log(error)
     }   
 }
@@ -69,7 +69,7 @@ client.on(Events.InteractionCreate, async Interaction => {
 
     if (!command)
     {
-        console.error('No command matching ${Interaction.command} was found.')
+        console.error(`No command matching ${Interaction.command} was found.`)
         return;
     }
 
@@ -95,3 +95,5 @@ client.on(Events.InteractionCreate, async Interaction => {
 });
 
 client.login(token)
+
+// node .\theBot.js

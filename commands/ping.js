@@ -1,13 +1,13 @@
-const { SlashCommandBuilder } = require('discord.js')
+// const { SlashCommandBuilder } = require('discord.js')
 
-module.exports = 
-{
-    data: new SlashCommandBuilder()
-        .setName('ping')
-        .setDescription('Checks if the bot is responding'),
+// module.exports = 
+// {
+//     data: new SlashCommandBuilder()
+//         .setName('ping')
+//         .setDescription('Checks if the bot is responding'),
 
-    async execute(Interaction)
-    {
-        await Interaction.reply(`Pong! Latency is ${Interaction.client.ws.ping}ms. `)
-    },
-}
+//     async execute(interaction)
+//     {
+//         await interaction.reply(`Pong! Latency is ${interaction.client.ws.ping}ms. `)
+//     },
+// }
