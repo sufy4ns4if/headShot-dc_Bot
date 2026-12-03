@@ -46,7 +46,7 @@ const games = {
 
     racing: [
         {
-            name: 'Forza Horizon 5',
+            name: 'Forza Horizon 6',
             description: 'Explore an open world with beautiful cars and racing events.'
         },
         {
@@ -90,9 +90,7 @@ module.exports = {
         const genreGames = games[genre];
 
         // Select a random game
-        const randomIndex = Math.floor(
-            Math.random() * genreGames.length
-        );
+        const randomIndex = Math.floor( Math.random() * genreGames.length );
 
         const selectedGame = genreGames[randomIndex];
 
