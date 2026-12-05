@@ -1,20 +1,10 @@
 const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
 
-// module.exports = {
+// module.exports =     ( ( simplest way to learn about the user profile command ) )    {
 // 	data: new SlashCommandBuilder()
 // 		.setName('profile')
 // 		.setDescription('View your profile'),
-// 	async execute(interaction) {
-// 		await interaction.reply('Here is your profile!');
-// 	}
-
-    // // i dont think were using opts here:)
-    // .addUserOption(option =>
-    //     option
-    //         .setName('user')
-    //         .setDescription('Select a user to view their profile')
-    //         .setRequired(false)
-    // ),
+// 	async execute(interaction) { await interaction.reply('Here is your profile!'); }    }
 
     module.exports =
     {
@@ -26,10 +16,8 @@ const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
 
             // Get the user who executed the command
             const user = await interaction.user.fetch();
-
-            // Get user's avatar
             const avatar = user.displayAvatarURL({
-                size: 256
+                size: 256,
             });
 
             // Create profile embed
@@ -65,9 +53,9 @@ const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
                         inline: true
                     }
                 )
-                .setFooter({
-                    text: 'Discord Profile'
-                })
+                // .setFooter({
+                //     text: 'Discord Profile'
+                // })
                 .setTimestamp();
 
             // Send profile
