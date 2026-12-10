@@ -18,6 +18,8 @@ const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
             const user = await interaction.user.fetch();
             const avatar = user.displayAvatarURL({
                 size: 256,
+    // Discord avatar sizes must be powers of 2
+    // (16, 32, 64, 128, 256, 512, etc.) px
             });
 
             // Create profile embed
@@ -45,6 +47,7 @@ const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
                         value: `<t:${Math.floor(
                             user.createdTimestamp / 1000
                         )}:D>`,
+            // Discord timestamps can be formatted using the <t:TIMESTAMP:FORMAT> syntax    
                         inline: true
                     },
                     {

@@ -1,8 +1,4 @@
-
-const {
-    SlashCommandBuilder,
-    EmbedBuilder
-} = require('discord.js');
+const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
 
 module.exports = {
     data: new SlashCommandBuilder()
@@ -15,8 +11,8 @@ module.exports = {
         const commands = interaction.client.commands;
 
         // Convert commands into embed fields
-        const commandFields = [...commands.values()].map(command => {
-
+        const commandFields = [...commands.values()].map(command =>
+        {
             const data = command.data.toJSON();
 
             // Generate usage instructions
@@ -48,6 +44,7 @@ module.exports = {
                 return detail;
 
             }).join('\n');
+
 
             return {
                 name: `/${data.name}`,
