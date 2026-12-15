@@ -3,7 +3,7 @@ const path = require('node:path');
 
 const { Client, Collection, Events, GatewayIntentBits, MessageFlags, REST, Routes } = require('discord.js');
 
-const { token, clientId, guildId, aiChannelId, geminiApiKey } = require('./config.json');
+const { token, clientId, guildId, aiChannelId } = require('./config.json');
 const cleaverbot = require('./utils/ai');
 
 
@@ -61,7 +61,7 @@ async function deployCommands() {
 
         console.log(`Registered ${body.length} global command(s)`);
 
-        if (guildId && guildId !== '1576191639804838090') {
+        if (guildId) {
 
             await rest.put(
                 Routes.applicationGuildCommands(clientId, guildId),

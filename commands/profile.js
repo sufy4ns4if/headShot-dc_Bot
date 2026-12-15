@@ -15,7 +15,7 @@ const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
         async execute(interaction) {
 
             // Get the user who executed the command
-            const user = await interaction.user.fetch();
+            const user = interaction.user;
             const avatar = user.displayAvatarURL({
                 size: 256,
     // Discord avatar sizes must be powers of 2

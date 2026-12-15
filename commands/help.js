@@ -67,7 +67,7 @@ module.exports = {
             )
             .addFields(commandFields.slice(0, 25))
             .setFooter({
-                text: 'GLASSSPACE • COMMAND DIRECTORY'
+                text: 'GLASSSPACE • HeadShot Gaming'
             })
             .setTimestamp();
 

@@ -8,7 +8,7 @@ const ai = new GoogleGenAI({
 
 async function cleaverbot(text, conversation = []) {
 
-    // Convert conversation history
+    // Convert conversation history - but it will stored in RAM only 
     const history = conversation.map((message, index) => ({
         role: index % 2 === 0 ? 'user' : 'model',
         parts: [{ text: message }]
@@ -34,8 +34,6 @@ async function cleaverbot(text, conversation = []) {
             `
         }
     });
-
     return response.text.trim();
 }
-
 module.exports = cleaverbot;

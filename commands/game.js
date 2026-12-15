@@ -35,8 +35,12 @@ const games = {
 
     survival: [
         {
-            name: 'Last of Us Part II',
+            name: 'Last of Us',
             description: 'A gripping story of survival in a post apocalyptic world.'
+        },
+        {
+            name: 'Cernobylite',
+            description: 'Zombie hords, gun fights, and stealth killing post apocalyptic world.'
         },
         {
             name: 'The Forest',
@@ -54,7 +58,7 @@ const games = {
             description: 'Street racing, customization and intense police chases.'
         },
         {
-            name: 'Crew Motorfest',
+            name: 'The Crew Motorfest',
             description: 'Open world racing with a variety of vehicles and events.'
         }
     ]

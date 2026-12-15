@@ -1,7 +1,7 @@
 
 const { SlashCommandBuilder } = require('discord.js');
 
-// Available gaming platforms (( Mock - JSON API ))
+// Available gaming platforms (Local mock data)
 const platforms = {
     pc: {
         name: 'PC',
